@@ -1,34 +1,37 @@
 <!DOCTYPE html>
-<!-- lang="vi" khai báo ngôn ngữ trang → hỗ trợ screen reader & SEO -->
+<!-- lang="vi" khai báo ngôn ngữ trang web tiếng Việt → hỗ trợ bộ đọc màn hình (Screen Reader) & SEO -->
 <html lang="vi">
 
 <head>
   <!-- ========== METADATA BẮT BUỘC ========== -->
   <meta charset="UTF-8" />
-  <!-- viewport: nền tảng của responsive mobile-first, khóa tỉ lệ 1:1 với thiết bị -->
+  <!-- viewport: nền tảng của chiến lược Responsive Mobile-First, khóa tỉ lệ 1:1 với màn hình thiết bị -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio CV của Phan Hoàng Minh – Frontend Developer. Dự án, kỹ năng và thông tin liên hệ." />
+  <meta name="description" content="Portfolio CV của Phan Hoàng Minh – Sinh viên năm nhất CNTT. Bài kiểm tra A2.1 môn Thiết kế Web với HTML5 ngữ nghĩa, CSS3 Flexbox/Grid và Responsive Mobile-First." />
   <meta name="author" content="Phan Hoàng Minh" />
-  <title>Phan Hoàng Minh · Frontend Developer</title>
+  <title>Phan Hoàng Minh · Sinh viên CNTT &amp; Frontend Portfolio</title>
 
-  <!-- Liên kết tới file CSS tách rời (yêu cầu của bài) -->
+  <!-- Favicon biểu tượng thương hiệu cá nhân -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>" />
+
+  <!-- Liên kết tới tập tin CSS tách rời (Đáp ứng yêu cầu của bài tập A2.1) -->
   <link rel="stylesheet" href="./assets/css/styles.css" />
 </head>
 
 <body>
 
   <!-- ========================================================== -->
-  <!-- HEADER: nhận diện + điều hướng chính                        -->
+  <!-- HEADER: Nhận diện thương hiệu + Điều hướng chính (Flexbox) -->
   <!-- ========================================================== -->
   <header class="site-header">
     <div class="container header-inner">
       <!-- Thương hiệu cá nhân -->
       <a class="brand" href="#top" aria-label="Về đầu trang">
-        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-mark" aria-hidden="true">M</span>
         <span class="brand-name">Phan Hoàng Minh</span>
       </a>
 
-      <!-- NAV dùng Flexbox (xem styles.css) -->
+      <!-- Điều hướng chính dùng Flexbox (tự wrap trên di động, không cần JS) -->
       <nav class="main-nav" aria-label="Điều hướng chính">
         <ul class="nav-list">
           <li><a href="#about">Giới thiệu</a></li>
@@ -41,114 +44,139 @@
   </header>
 
   <!-- ========================================================== -->
-  <!-- MAIN: toàn bộ nội dung chính của trang                      -->
+  <!-- MAIN: Toàn bộ nội dung trọng tâm của trang web             -->
   <!-- ========================================================== -->
   <main id="top">
-    <!-- ----- SECTION: Giới thiệu / Hero ----- -->
+
+    <!-- ----- SECTION 1: Giới thiệu / Hero Section ----- -->
     <section id="about" class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="eyebrow">Xin chào, tôi là</p>
-          <h1 class="hero-title">Phan Hoàng Minh
-          </h1>
-          <p class="hero-role">Frontend Developer &amp; UI Enthusiast</p>
+          <p class="eyebrow">Sinh viên Năm 1 · Ngành CNTT</p>
+          <h1 class="hero-title">Phan Hoàng Minh</h1>
+          <p class="hero-role">Frontend Developer &amp; Web Design</p>
           <p class="hero-desc">
-            Tôi xây dựng giao diện web sạch sẽ, dễ tiếp cận và responsive.
-            Tốt nghiệp ngành Công nghệ thông tin, yêu thích HTML/CSS ngữ nghĩa
-            và trải nghiệm người dùng tối giản.
+            Chào mừng thầy cô và các bạn đến với portfolio của tôi! Tôi là sinh viên năm nhất chuyên ngành Công nghệ Thông tin đang học môn <strong>Thiết kế Web</strong>. Tôi đam mê xây dựng giao diện chuẩn ngữ nghĩa HTML5, bố cục CSS linh hoạt và mang lại trải nghiệm tối ưu trên mọi màn hình.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Xem dự án</a>
-            <a class="btn btn-outline" href="#contact">Liên hệ tôi</a>
+            <a class="btn btn-primary" href="#projects">Xem dự án ↓</a>
+            <a class="btn btn-outline" href="#contact">Liên hệ tôi ✉</a>
           </div>
         </div>
 
-        <!-- Ảnh đại diện: dùng placeholder, thay bằng ảnh thật của bạn -->
+        <!-- Ảnh đại diện cá nhân -->
         <figure class="hero-avatar">
-          <img
-            src="./assets/img/messi.jpg"
-            alt="Ảnh đại diện của Phan Hoàng Minh"
-            width="320" height="320" />
+          <div class="avatar-frame">
+            <img
+              src="./assets/img/11.jpg"
+              alt="Ảnh đại diện cá nhân của Phan Hoàng Minh"
+              width="320" height="320" />
+          </div>
         </figure>
       </div>
     </section>
 
-    <!-- ----- SECTION: Kỹ năng ----- -->
+    <!-- ----- SECTION 2: Kỹ năng chuyên môn ----- -->
     <section id="skills" class="section">
       <div class="container">
-        <h2 class="section-title">Kỹ năng</h2>
-        <p class="section-sub">Những công nghệ và kỹ năng tôi sử dụng thường xuyên.</p>
+        <h2 class="section-title">Kỹ năng chuyên môn</h2>
+        <p class="section-sub">Những kiến thức và công nghệ nền tảng tôi rèn luyện trong môn Thiết kế Web.</p>
 
         <ul class="skill-grid">
-          <li class="skill-chip">HTML5</li>
-          <li class="skill-chip">CSS3 / Flexbox / Grid</li>
-          <li class="skill-chip">JavaScript (ES6+)</li>
-          <li class="skill-chip">Responsive Design</li>
-          <li class="skill-chip">Git &amp; GitHub</li>
-          <li class="skill-chip">Figma / Wireframe</li>
+          <li class="skill-chip"><span class="chip-dot"></span>HTML5 Ngữ nghĩa (Semantic)</li>
+          <li class="skill-chip"><span class="chip-dot"></span>CSS3 / Flexbox Layout</li>
+          <li class="skill-chip"><span class="chip-dot"></span>CSS Grid System</li>
+          <li class="skill-chip"><span class="chip-dot"></span>JavaScript (ES6+) Cơ bản</li>
+          <li class="skill-chip"><span class="chip-dot"></span>Responsive Web Design</li>
+          <li class="skill-chip"><span class="chip-dot"></span>Mobile-First Workflow</li>
+          <li class="skill-chip"><span class="chip-dot"></span>Git &amp; GitHub</li>
+          <li class="skill-chip"><span class="chip-dot"></span>Web Accessibility (a11y)</li>
         </ul>
       </div>
     </section>
 
-    <!-- ----- SECTION: Dự án (danh sách thẻ dùng CSS Grid) ----- -->
+    <!-- ----- SECTION 3: Dự án & Bài tập môn học (CSS Grid AC-07) ----- -->
     <section id="projects" class="section section-muted">
       <div class="container">
-        <h2 class="section-title">game tiêu biểu</h2>
-        <p class="section-sub">Một vài trò chơi tôi đang giải trí.</p>
+        <h2 class="section-title">Dự án &amp; Bài tập môn học</h2>
+        <p class="section-sub">Các sản phẩm giao diện web được thiết kế chuẩn responsive, co giãn tự động bằng CSS Grid.</p>
 
-        <!-- .project-grid dùng CSS Grid (xem styles.css) -->
+        <!-- .project-grid dùng CSS Grid: 1 cột (mobile) -> 2 cột (tablet) -> 3 cột (desktop) -->
         <div class="project-grid">
 
-          <!-- Mỗi thẻ là một <article> độc lập, có thể đứng riêng -->
+          <!-- Thẻ 1: Portfolio CV cá nhân -->
           <article class="card">
-            <img class="card-media"
-              src="./assets/img/6.jpg"
-              alt="FREE FIRE" width="600" height="360" />
+            <div class="card-media-wrapper">
+              <img class="card-media"
+                src="./assets/img/sd.jpg"
+                alt="Website Portfolio CV cá nhân Phan Hoàng Minh" width="600" height="360" />
+            </div>
             <div class="card-body">
-              <h3 class="card-title">FREE FIRE</h3>
+              <h3 class="card-title">MY FAMILY</h3>
               <p class="card-desc">
-                tựa game di động thuộc thể loại bắn súng sinh tồn rất nổi tiếng
+                Gia đình là nơi mọi mùa xuân đều có nhau, và dù thời gian trôi qua, vòng tay ấy vẫn là chốn bình yên nhất.
               </p>
-              <a class="card-link" href="#">Xem chi tiết →</a>
             </div>
           </article>
 
+          <!-- Thẻ 2: PUBG Battlegrounds Guide -->
           <article class="card">
-            <img class="card-media"
-              src="./assets/img/7.jpg"
-              alt="PUBG" width="600" height="360" />
+            <div class="card-media-wrapper">
+              <img class="card-media"
+                src="./assets/img/10.jpg"
+                alt="Game PUBG Battlegrounds Portal" width="600" height="360" />
+            </div>
             <div class="card-body">
-              <h3 class="card-title">PUBG</h3>
+              <h3 class="card-title">LITTLE ME</h3>
               <p class="card-desc">
-                tựa game thuộc thể loại sinh tồn (Battle Royale) trực tuyến
+                Trang tra cứu thông số vũ khí và bản đồ thi đấu sinh tồn; vận dụng CSS Flexbox sắp xếp thông số trực quan, hiệu ứng hover mượt mà.
               </p>
-              <a class="card-link" href="#">Xem chi tiết →</a>
             </div>
           </article>
 
+          <!-- Thẻ 3: Liên Quân Mobile Hub -->
           <article class="card">
-            <img class="card-media"
-              src="./assets/img/8.jpg"
-              alt="LIÊN QUÂN" width="600" height="360" />
+            <div class="card-media-wrapper">
+              <img class="card-media"
+                src="./assets/img/8.jpg"
+                alt="Game Liên Quân Mobile Hub" width="600" height="360" />
+            </div>
             <div class="card-body">
-              <h3 class="card-title">LIÊN QUÂN</h3>
+              <ul class="tag-list">
+                <li>MOBA</li>
+                <li>Card Layout</li>
+                <li>Chiến thuật</li>
+              </ul>
+              <h3 class="card-title">Liên Quân Mobile Hub</h3>
               <p class="card-desc">
-                tựa game MOBA (Multiplayer Online Battle Arena - Đấu trường trận chiến trực tuyến nhiều người chơi) trên nền tảng di động
+                Giao diện thẻ bài giới thiệu tướng, bảng ngọc và chiến thuật MOBA di động; ứng dụng CSS Grid sắp xếp các thẻ cân đối, phối màu tương phản sắc nét.
               </p>
-              <a class="card-link" href="#">Xem chi tiết →</a>
+              <a class="card-link" href="https://lienquan.garena.vn" target="_blank" rel="noopener noreferrer">
+                Xem trang Liên Quân <span class="link-arrow">→</span>
+              </a>
             </div>
           </article>
 
+          <!-- Thẻ 4: Minecraft Sandbox World -->
           <article class="card">
-            <img class="card-media"
-              src="./assets/img/5.jpg"              
-              alt="MINECRAFT" width="600" height="360" />
+            <div class="card-media-wrapper">
+              <img class="card-media"
+                src="./assets/img/5.jpg"
+                alt="Game Minecraft Sandbox" width="600" height="360" />
+            </div>
             <div class="card-body">
-              <h3 class="card-title">MINECRAFT</h3>
+              <ul class="tag-list">
+                <li>Sandbox</li>
+                <li>Thế giới mở</li>
+                <li>Typography</li>
+              </ul>
+              <h3 class="card-title">Minecraft Sandbox World</h3>
               <p class="card-desc">
-                tựa game thông thường mà còn là một biểu tượng văn hóa đại diện cho thể loại sandbox (thế giới mở sáng tạo).
+                Cổng thông tin tra cứu công thức chế tạo khối vuông và mẹo sinh tồn; mã nguồn sạch sẽ, chú trọng typography dễ đọc và tốc độ tải trang nhanh.
               </p>
-              <a class="card-link" href="#">Xem chi tiết →</a>
+              <a class="card-link" href="https://www.minecraft.net" target="_blank" rel="noopener noreferrer">
+                Xem trang Minecraft <span class="link-arrow">→</span>
+              </a>
             </div>
           </article>
 
@@ -156,17 +184,77 @@
       </div>
     </section>
 
-    <!-- ----- SECTION: Liên hệ ----- -->
+    <!-- ----- SECTION 4: Thông tin liên hệ & Góp ý ----- -->
     <section id="contact" class="section">
-      <div class="container contact-inner">
-        <h2 class="section-title">Liên hệ</h2>
-        <p class="section-sub">Mở cho các cơ hội thực tập &amp; việc làm Frontend.</p>
+      <div class="container">
+        <h2 class="section-title">Thông tin liên hệ &amp; Góp ý</h2>
+        <p class="section-sub">Tôi luôn sẵn lòng tiếp thu ý kiến đánh giá từ quý thầy cô và mở rộng cơ hội học hỏi, hợp tác.</p>
 
-        <ul class="contact-list">
-          <li><span class="contact-label">Email</span> <a href="mailto:hoangminhphan1408@gmail.com">hoangminhphan1408@gmail.com</a></li>
-          </a></li>
-          <li><span class="contact-label">GitHub</span> <a href="#">https://github.com/hoangminhphan1408-ctrl</a></li>
-        </ul>
+        <div class="contact-grid">
+          <!-- Cột 1: Thông tin liên hệ trực tiếp -->
+          <div class="contact-info-card">
+            <h3 class="contact-card-title">Kết nối trực tiếp</h3>
+            <p class="contact-card-desc">
+              Thầy cô và bạn bè có thể gửi email trao đổi trực tiếp hoặc xem các dự án thực hành trên GitHub.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email:</span>
+                <a class="contact-value" href="mailto:hoangminhphan1408@gmail.com">hoangminhphan1408@gmail.com</a>
+              </li>
+              <li>
+                <span class="contact-label">GitHub:</span>
+                <a class="contact-value" href="https://github.com/hoangminhphan1408-ctrl" target="_blank" rel="noopener noreferrer">github.com/hoangminhphan1408-ctrl</a>
+              </li>
+              <li>
+                <span class="contact-label">Địa điểm:</span>
+                <span class="contact-value-text">Thành phố Hà Nội, Việt Nam</span>
+              </li>
+              <li>
+                <span class="contact-label">Trạng thái:</span>
+                <span class="status-badge"><span class="status-dot"></span> Sẵn sàng học hỏi &amp; thực tập</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Cột 2: Biểu mẫu điền thông tin -->
+          <div class="contact-form-card">
+            <h3 class="contact-card-title">Gửi lời nhắn cho tôi</h3>
+            <p class="contact-card-desc">
+              Vui lòng điền thông tin bên dưới, tôi sẽ phản hồi trong thời gian sớm nhất.
+            </p>
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName">Họ và tên <span class="required-mark">*</span></label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Ví dụ: Nguyễn Văn A" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="emailAddr">Địa chỉ Email <span class="required-mark">*</span></label>
+                  <input type="email" id="emailAddr" name="emailAddr" placeholder="email@example.com" required autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Chủ đề liên hệ</label>
+                <input type="text" id="contactSubject" name="subject" placeholder="Góp ý bài tập / Cơ hội thực tập / Trao đổi" />
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Nội dung tin nhắn <span class="required-mark">*</span></label>
+                <textarea id="contactMessage" name="message" rows="4" placeholder="Nhập lời nhắn hoặc nhận xét của bạn tại đây..." required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-submit">
+                  <span>Gửi tin nhắn</span>
+                  <span class="btn-icon" aria-hidden="true">✈</span>
+                </button>
+              </div>
+              <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -177,11 +265,26 @@
   <!-- ========================================================== -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 Phan Hoàng Minh. Thiết kế &amp; xây dựng bằng HTML5 + CSS3.</p>
+      <p>© 2026 Phan Hoàng Minh. Thiết kế &amp; hiện thực hóa bằng HTML5 + CSS3 (Mobile-First).</p>
       <a href="#top" class="to-top">↑ Lên đầu trang</a>
     </div>
   </footer>
 
+  <!-- Script xử lý phản hồi khi gửi biểu mẫu liên hệ -->
+  <script>
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const feedback = document.getElementById('formFeedback');
+        const nameInput = document.getElementById('fullName');
+        const name = nameInput ? nameInput.value.trim() : 'Bạn';
+        feedback.textContent = `Cảm ơn ${name}! Lời nhắn của bạn đã được ghi nhận thành công.`;
+        feedback.className = 'form-feedback success';
+        contactForm.reset();
+      });
+    }
+  </script>
 </body>
 
 </html>

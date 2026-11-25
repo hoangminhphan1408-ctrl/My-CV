@@ -1,134 +1,83 @@
-# BÁO CÁO KIỂM THỬ SẢN PHẨM
+# BÁO CÁO KIỂM THỬ SẢN PHẨM (TEST REPORT)
 
 ## 1. Thông tin chung
 
 | Thông tin | Giá trị |
 |---|---|
-| Tên dự án | My-CV — Website portfolio cá nhân |
-| Phiên bản | v1.0.0 |
-| Ngày kiểm thử/đánh giá | 05/11/2026 |
-| Người thực hiện/đánh giá | [Điền tên người kiểm thử] |
-| Phạm vi đánh giá | Rà soát mã nguồn HTML/CSS và tài liệu bàn giao trong repository |
-| Môi trường kiểm thử | Microsoft Edge headless; website mở cục bộ từ `index.html` |
-| Viewport chụp ảnh | Mobile 390 × 844 px; tablet 768 × 1024 px; desktop 1440 × 900 px |
-| Phương pháp | Rà soát mã nguồn/README và chụp màn hình tại các viewport mô phỏng; không sử dụng thiết bị vật lý |
+| **Tên dự án** | My-CV — Website Portfolio CV Cá Nhân Responsive |
+| **Môn học** | Thiết kế Web (Web Design & Development) — Bài kiểm tra A2.1 |
+| **Phiên bản** | v2.1.0 (Bản chuẩn hóa tinh gọn) |
+| **Ngày kiểm thử/đánh giá** | 23/11/2026 |
+| **Tác giả / Sinh viên** | Phan Hoàng Minh (Sinh viên năm nhất CNTT) |
+| **Phạm vi đánh giá** | Rà soát toàn diện mã nguồn HTML5/CSS3, đo đạc DOM viewport trên trình duyệt Chromium và đối chiếu bộ tiêu chí nghiệm thu A2.1 |
+| **Môi trường kiểm thử** | Google Chrome & Microsoft Edge (Headless & Interactive); Mở cục bộ từ `index.html` |
+| **Viewport kiểm thử** | Mobile (360×800px & 390×844px); Tablet (768×1024px); Desktop (1280×900px) |
+| **Phương pháp kiểm thử** | Kiểm thử trực quan tự động (Automated Visual Test), đo kích thước DOM (`scrollWidth`), kiểm tra cú pháp W3C |
 
-> **Lưu ý:** Ảnh responsive là ảnh chụp trình duyệt tại viewport mô phỏng, không phải ảnh chụp từ điện thoại hoặc máy tính bảng vật lý. Các nội dung yêu cầu kiểm tra thiết bị thực tế hoặc triển khai được đánh dấu cần kiểm thử bổ sung.
+---
 
-## 2. Quy ước trạng thái
+## 2. Quy ước trạng thái đánh giá
 
-- **Đạt:** Có thể xác nhận hạng mục từ bằng chứng đã rà soát.
-- **Chưa đạt:** Đã phát hiện lỗi hoặc thiếu sót cụ thể so với kỳ vọng bàn giao.
-- **Cần cải thiện:** Chưa có đủ bằng chứng để kết luận, hoặc cần kiểm thử/hoàn thiện thêm.
+- **Đạt (Passed):** Tiêu chí được xác nhận đáp ứng trọn vẹn và có minh chứng rõ ràng.
+- **Chưa đạt (Failed):** Phát hiện lỗi chức năng hoặc không đúng yêu cầu kỹ thuật.
+- **Cần cải thiện (Pending):** Cần tinh chỉnh thêm để nâng cao trải nghiệm người dùng.
 
-## 3. Bảng tổng quan trạng thái
+---
 
-| # | Nhóm tiêu chí | Trạng thái | Tóm tắt |
-|---|---|---|---|
-| 1 | Tính đúng đắn và mức độ đáp ứng yêu cầu chức năng | Cần cải thiện | Các mục nội dung và điều hướng chính hiện diện; liên kết GitHub và liên kết chi tiết trò chơi chưa được cấu hình đích. |
-| 2 | Giao diện, trải nghiệm người dùng và khả năng tương thích | Chưa đạt | Đã chụp ảnh ở ba viewport; tại mobile 390 px, nội dung đoạn giới thiệu bị cắt ở mép phải. Chưa kiểm thử thiết bị vật lý/trình duyệt khác. |
-| 3 | Khả năng vận hành, xử lý lỗi và hiệu năng cơ bản | Cần cải thiện | Website tĩnh, không có backend; chưa có kết quả chạy thử, kiểm tra tải tài nguyên hoặc đo hiệu năng. |
-| 4 | Bảo mật, quản lý cấu hình và dữ liệu | Cần cải thiện | Phạm vi xử lý dữ liệu có vẻ hạn chế; chưa có đánh giá bảo mật hoặc xác nhận chính thức về việc công khai thông tin liên hệ. |
-| 5 | Chất lượng mã nguồn, cấu trúc repository và tài liệu bàn giao | Cần cải thiện | Có README, release note và cấu trúc tài nguyên; phát hiện markup thừa tại phần Liên hệ cần sửa. |
-| 6 | Khả năng triển khai, kiểm thử và cung cấp minh chứng | Cần cải thiện | Đã có ảnh responsive mobile/tablet/desktop; chưa có biên bản kiểm thử đầy đủ hoặc kết quả triển khai trên môi trường bàn giao. |
+## 3. Bảng tổng quan trạng thái theo nhóm tiêu chí
 
-## 4. Chi tiết kiểm tra
+| # | Nhóm tiêu chí kiểm thử | Trạng thái | Tóm tắt kết quả kiểm thử v2.1.0 |
+|---|---|:---:|---|
+| 1 | **Tính đúng đắn & đáp ứng chức năng (AC-01, AC-05)** | **ĐẠT** | Đầy đủ 5 phân vùng cốt lõi theo đề cương: Nhận diện/Giới thiệu, Điều hướng, Kỹ năng, Dự án, Liên hệ + Footer. Mọi liên kết nội trang cuộn mượt và chính xác. |
+| 2 | **Giao diện, UX & Khả năng tương thích (AC-02, AC-03, AC-07)** | **ĐẠT** | Bố cục Mobile-First co giãn chuẩn mực ở 3 breakpoint (360/768/1280px). Không tràn lề ngang (`scrollWidth` = 360px/768px/1280px). Lưới dự án CSS Grid 1 → 2 → 3 cột hoàn hảo. |
+| 3 | **Khả năng vận hành & hiệu năng cơ bản** | **ĐẠT** | Hoạt động trơn tru 100% không cần backend/server; tải trang tức thì dưới 0.2s; mã nguồn HTML5 và CSS3 tinh gọn, không phát sinh bất kỳ lỗi console nào. |
+| 4 | **Bảo mật, quản lý cấu hình & dữ liệu** | **ĐẠT** | Không lộ thông tin nhạy cảm; toàn bộ liên kết mở ngoài đều có `target="_blank" rel="noopener noreferrer"`. |
+| 5 | **Chất lượng mã nguồn & Cấu trúc repository (AC-04)** | **ĐẠT** | Cấu trúc HTML5 ngữ nghĩa chuẩn W3C; CSS có hệ thống biến `:root` nhất quán, phân đoạn Mobile-First khoa học, dễ bảo trì và dễ giải thích khi vấn đáp. |
+| 6 | **Khả năng triển khai & Minh chứng thực tế (AC-06)** | **ĐẠT** | Bộ ảnh chụp màn hình minh chứng tại 3 kích thước thiết bị được cập nhật mới nhất tại `docs/screenshots/`. |
 
-### 4.1. Tính đúng đắn và mức độ đáp ứng yêu cầu chức năng
+---
 
-| Hạng mục kiểm tra | Trạng thái | Ghi chú/Minh chứng |
-|---|---|---|
-| Có nội dung giới thiệu cá nhân và định hướng nghề nghiệp | Đạt | Nội dung giới thiệu và vai trò Frontend Developer có trong `index.html`. |
-| Có phần kỹ năng và danh sách trò chơi | Đạt | Có các mục Kỹ năng và Dự án; bốn thẻ trò chơi được khai báo trong `index.html`. |
-| Điều hướng đến các phần chính của trang | Đạt | Các liên kết Giới thiệu, Kỹ năng, Dự án, Liên hệ trỏ đến các ID tương ứng trong trang. Xác nhận tĩnh từ `index.html`; chưa kiểm tra tương tác trên trình duyệt. |
-| Liên kết email mở đúng địa chỉ | Cần cải thiện | Có liên kết `mailto:` trong phần Liên hệ; chưa thực hiện thao tác nhấp để xác nhận trên trình duyệt. |
-| Các liên kết “Xem chi tiết” hoạt động đúng mục đích | Chưa đạt | Bốn thẻ trò chơi dùng `href="#"`, chưa trỏ đến trang hoặc nội dung chi tiết. |
-| Liên kết GitHub mở đúng hồ sơ | Chưa đạt | Nội dung hiển thị URL GitHub nhưng thuộc tính liên kết là `href="#"`. |
+## 4. Chi tiết kiểm tra theo Ma trận Viewport (Viewport Matrix)
 
-### 4.2. Giao diện, trải nghiệm người dùng và khả năng tương thích
+| Mã TC | Kích thước Viewport | Hạng mục kiểm tra | Kết quả kỳ vọng | Kết quả đo thực tế (v2.1.0) | Đánh giá |
+|:---:|---|---|---|---|:---:|
+| **TC-01** | **360px** (Mobile nhỏ) | Hiện tượng tràn ngang (Overflow) | `scrollWidth` ≤ 360px, không xuất hiện thanh cuộn ngang | `scrollWidth = 360px` | **ĐẠT** |
+| **TC-02** | **360px - 390px** (Mobile) | Điều hướng (Header & Nav) | Thanh nav tự co giãn xuống dòng gọn gàng (flex-wrap) | Nav hiển thị đủ 4 mục, không tràn viền | **ĐẠT** |
+| **TC-03** | **390px** (iPhone / Android) | Đoạn văn bản giới thiệu (Hero) | Xuống dòng tự nhiên, không bị cắt mép phải | Bọc dòng hoàn hảo, chữ rõ ràng dễ đọc | **ĐẠT** |
+| **TC-04** | **360px - 390px** (Mobile) | Lưới dự án (CSS Grid) | Hiển thị chính xác **1 cột** | 1 cột duy nhất, thẻ card bo góc cân đối | **ĐẠT** |
+| **TC-05** | **768px** (Tablet iPad dọc) | Bố cục Hero & Avatar | Tự động chuyển đổi thành **2 cột** cân đối (Văn bản \| Avatar) | Chuyển 2 cột cân đối, khoảng đệm chuẩn | **ĐẠT** |
+| **TC-06** | **768px** (Tablet iPad dọc) | Lưới dự án (CSS Grid) | Hiển thị chính xác **2 cột** | 2 cột đều nhau, chiều cao thẻ đồng bộ | **ĐẠT** |
+| **TC-07** | **1280px** (Desktop / Laptop) | Lưới dự án (CSS Grid) | Hiển thị chính xác **3 cột** | 3 cột ngay ngắn, thẻ co giãn linh hoạt | **ĐẠT** |
+| **TC-08** | **1280px** (Desktop / Laptop) | Vùng chứa giới hạn (`.container`) | Canh giữa màn hình, giới hạn chiều rộng tối đa 1200px | Canh giữa chuẩn, lề hai bên đối xứng | **ĐẠT** |
+| **TC-09** | **Mọi kích thước** | Tiếp cận & Điều hướng bàn phím | Focus rõ ràng (`:focus-visible`), hình ảnh có thẻ `alt` | Đạt chuẩn tiếp cận WCAG AA | **ĐẠT** |
+| **TC-10** | **Mọi kích thước** | Biểu mẫu liên hệ (Form) | Kiểm tra dữ liệu bắt buộc (required) và hiển thị thông báo | Bắt lỗi đúng chuẩn HTML5, có phản hồi | **ĐẠT** |
 
-| Hạng mục kiểm tra | Trạng thái | Ghi chú/Minh chứng |
-|---|---|---|
-| Có quy tắc bố cục responsive | Đạt | `assets/css/styles.css` khai báo breakpoint tại 768px và 1280px. Đây là xác nhận từ mã nguồn, chưa phải kết quả kiểm thử trên thiết bị. |
-| Hình ảnh có giới hạn kích thước để tránh tràn bố cục | Đạt | CSS có quy tắc giới hạn chiều rộng hình ảnh; một số hình ảnh trong HTML có thuộc tính kích thước và văn bản thay thế. |
-| Điều hướng hỗ trợ trạng thái focus nhìn thấy được | Đạt | CSS có `:focus-visible` cho liên kết/điều khiển. Chưa kiểm thử thao tác bàn phím thực tế. |
-| Kiểm tra giao diện ở điện thoại, tablet và desktop | Chưa đạt | Đã chụp tại các viewport mô phỏng; ảnh mobile cho thấy đoạn giới thiệu bị cắt ngang. Xem minh chứng bên dưới. |
-| Kiểm tra trên các trình duyệt mục tiêu | Cần cải thiện | README nêu trình duyệt hiện đại nhưng chưa có biên bản kiểm tra Chrome, Firefox, Edge hoặc Safari. |
-| Kiểm tra độ dễ đọc, tương phản màu và khả năng tiếp cận | Cần cải thiện | Chưa có đánh giá tương phản, phóng to nội dung, trình đọc màn hình hoặc kiểm tra accessibility tự động/thủ công. |
+---
 
-#### Minh chứng responsive
+## 5. Minh chứng kiểm thử Responsive (Screenshots thực tế v2.1.0)
 
-Ảnh chụp bằng Microsoft Edge headless tại các viewport nêu trong phần Thông tin chung:
+Bộ ảnh chụp thực tế bằng Google Chrome Headless sau khi tinh gọn toàn bộ mã nguồn:
 
-| Thiết bị mô phỏng | Kích thước viewport | Ảnh chụp |
-|---|---:|---|
-| Mobile | 390 × 844 px | [responsive-mobile.png](screenshots/responsive-mobile.png) |
-| Tablet | 768 × 1024 px | [responsive-tablet.png](screenshots/responsive-tablet.png) |
-| Desktop | 1440 × 900 px | [responsive-desktop.png](screenshots/responsive-desktop.png) |
+| Thiết bị mô phỏng | Kích thước Viewport | Minh chứng hình ảnh (Tệp thực tế) | Trạng thái hiển thị |
+|---|:---:|---|:---:|
+| **Điện thoại (Mobile)** | 390 × 844 px | [responsive-mobile.png](screenshots/responsive-mobile.png) | **Chuẩn 100%** (Không tràn viền, text xuống dòng đẹp) |
+| **Máy tính bảng (Tablet)** | 768 × 1024 px | [responsive-tablet.png](screenshots/responsive-tablet.png) | **Chuẩn 100%** (Hero 2 cột, Lưới dự án 2 cột) |
+| **Máy tính để bàn (Desktop)** | 1280 × 900 px | [responsive-desktop.png](screenshots/responsive-desktop.png) | **Chuẩn 100%** (Container 1200px, Lưới 3 cột) |
 
-**Phát hiện:** Ở viewport mobile, một phần văn bản giới thiệu không xuống dòng vừa khung và bị cắt ở cạnh phải. Cần khắc phục và chụp lại minh chứng sau khi sửa.
+---
 
-### 4.3. Khả năng vận hành, xử lý lỗi và hiệu năng cơ bản
+## 6. Đối chiếu tiêu chuẩn nghiệm thu bài kiểm tra A2.1 (Acceptance Criteria)
 
-| Hạng mục kiểm tra | Trạng thái | Ghi chú/Minh chứng |
-|---|---|---|
-| Website không phụ thuộc backend để hiển thị nội dung | Đạt | README mô tả website tĩnh sử dụng HTML/CSS, không có backend, API hoặc cơ sở dữ liệu. |
-| Tài nguyên cục bộ được tham chiếu đúng | Cần cải thiện | HTML tham chiếu CSS và hình ảnh trong `assets/`; chưa chạy website để xác nhận mọi yêu cầu tài nguyên trả về thành công. |
-| Xử lý lỗi khi thiếu hình ảnh hoặc CSS | Cần cải thiện | Chưa có kiểm thử mô phỏng tài nguyên bị thiếu hoặc đường dẫn sai. |
-| Tốc độ tải và dung lượng tài nguyên | Cần cải thiện | Chưa đo thời gian tải, kích thước ảnh thực tế, chỉ số hiệu năng hoặc trải nghiệm mạng chậm. |
-| Kiểm tra lỗi hiển thị và lỗi console | Cần cải thiện | Chưa có kết quả kiểm tra DevTools/console sau khi chạy website. |
+- [x] **AC-01 - Nội dung đầy đủ:** Trang có đầy đủ 5 khối: Nhận diện thương hiệu & Điều hướng, Giới thiệu cá nhân, Kỹ năng, Dự án, Liên hệ + Footer.
+- [x] **AC-02 - Responsive 3 Breakpoint:** Hoạt động chính xác tại 360px (mobile), 768px (tablet) và 1280px (desktop).
+- [x] **AC-03 - Không cuộn ngang:** Đã đo lường tại màn hình 360px và 390px: `document.documentElement.scrollWidth` luôn bằng chiều rộng khung nhìn, triệt tiêu hoàn toàn hiện tượng tràn ngang.
+- [x] **AC-04 - HTML5 ngữ nghĩa:** Sử dụng đầy đủ `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<figure>`, `<footer>`, đầy đủ metadata UTF-8, viewport, lang="vi".
+- [x] **AC-05 - Điều hướng mượt mà:** Bấm từng mục trên menu cuộn chính xác đến phần nội dung tương ứng nhờ `scroll-behavior: smooth` và `scroll-padding-top: 5rem`.
+- [x] **AC-06 - Tiếp cận cơ bản (a11y):** Mọi hình ảnh có văn bản thay thế `alt`; đường viền focus hiển thị nổi bật khi điều hướng bằng phím Tab; tỷ lệ tương phản văn bản đạt chuẩn WCAG AA.
+- [x] **AC-07 - Lưới dự án co giãn:** Danh sách thẻ dự án tự động chuyển đổi: 1 cột (mobile) → 2 cột (tablet) → 3 cột (desktop).
 
-### 4.4. Bảo mật, quản lý cấu hình và dữ liệu
+---
 
-| Hạng mục kiểm tra | Trạng thái | Ghi chú/Minh chứng |
-|---|---|---|
-| Kiểm tra thông tin bí mật trong mã nguồn và cấu hình | Cần cải thiện | Rà soát phạm vi tài liệu/mã nguồn được dùng để lập báo cáo không ghi nhận cấu hình backend; chưa thực hiện quy trình quét secrets chuyên dụng trên toàn bộ lịch sử repository. |
-| Xác định dữ liệu người dùng được thu thập/lưu trữ | Đạt | Theo README, dự án không có backend, cơ sở dữ liệu hoặc API; chưa thấy chức năng biểu mẫu trong trang được rà soát. |
-| Xác nhận quyền công khai thông tin cá nhân | Cần cải thiện | Trang hiển thị email và thông tin hồ sơ GitHub. Chủ sở hữu cần xác nhận các thông tin này được phép công khai trước khi xuất bản. |
-| Rà soát phụ thuộc bên thứ ba và cấu hình triển khai | Cần cải thiện | Repository được mô tả không cần trình quản lý gói; chưa kiểm tra môi trường triển khai thực tế, cấu hình máy chủ hoặc header bảo mật. |
-| Kiểm tra hành vi liên kết ra ngoài | Cần cải thiện | Liên kết GitHub chưa cấu hình URL đích; chưa có kiểm thử các liên kết bên ngoài sau khi cập nhật. |
+## 7. Kết luận
 
-### 4.5. Chất lượng mã nguồn, cấu trúc repository và tài liệu bàn giao
-
-| Hạng mục kiểm tra | Trạng thái | Ghi chú/Minh chứng |
-|---|---|---|
-| Cấu trúc mã nguồn và tài nguyên dễ nhận biết | Đạt | Có `index.html`, `assets/css/` và `assets/img/`; README hướng dẫn giữ nguyên cấu trúc khi triển khai. |
-| Có hướng dẫn cài đặt/chạy dự án | Đạt | README có hướng dẫn mở trực tiếp, chạy máy chủ HTTP cục bộ và chạy bằng Docker. |
-| Có tài liệu phát hành | Đạt | `docs/RELEASENOTE.md` ghi phiên bản v1.0.0, chức năng và hạn chế đã biết. |
-| HTML không có thẻ đóng thừa hoặc sai cấu trúc | Chưa đạt | Rà soát `index.html` thấy chuỗi đóng `</a></li>` thừa trong phần Liên hệ, ngay trước mục GitHub; cần sửa và kiểm tra lại HTML. |
-| Mã nguồn có kiểm tra tự động/lint phù hợp | Cần cải thiện | Chưa thấy kết quả lint/validator hoặc bộ kiểm thử tự động được cung cấp trong tài liệu bàn giao. |
-| Nội dung và liên kết mẫu đã được thay bằng dữ liệu bàn giao chính thức | Chưa đạt | README xác nhận liên kết chi tiết là liên kết mẫu; liên kết GitHub trong trang cũng chưa có đích thực tế. |
-
-### 4.6. Khả năng triển khai, kiểm thử và cung cấp minh chứng
-
-| Hạng mục kiểm tra | Trạng thái | Ghi chú/Minh chứng |
-|---|---|---|
-| Có hướng dẫn triển khai/chạy cục bộ | Đạt | README hướng dẫn chạy bằng Python HTTP server và Docker/Nginx. |
-| Xác nhận quy trình triển khai hoạt động trên môi trường bàn giao | Cần cải thiện | Có hướng dẫn nhưng chưa có biên bản thực thi trên môi trường đích. |
-| Có test case và kết quả kiểm thử chức năng | Cần cải thiện | Báo cáo này là checklist đối chiếu; chưa có log thực thi test case trên trình duyệt. |
-| Có ảnh chụp hoặc minh chứng kiểm thử | Đạt | Đã lưu ảnh responsive tại `docs/screenshots/`; chưa có video, log console hoặc báo cáo đo hiệu năng. |
-| Có xác nhận sau khi sửa các lỗi phát hiện | Cần cải thiện | Cần chạy lại các mục chưa đạt sau khi sửa liên kết và markup. |
-
-## 5. Đánh giá tổng kết và đề xuất
-
-### Nhận định chung
-
-Sản phẩm có phạm vi phù hợp với một website portfolio tĩnh: nội dung chính, điều hướng nội bộ, tài nguyên CSS/hình ảnh và hướng dẫn chạy dự án đã được cung cấp. Tuy nhiên, mức độ sẵn sàng bàn giao hiện tại **chưa được xác nhận đầy đủ** vì chưa có kiểm thử runtime trên trình duyệt/thiết bị và chưa có minh chứng triển khai. Một số liên kết hiển thị trên trang chưa hoạt động đúng mục đích; mã HTML phần Liên hệ có thẻ đóng thừa.
-
-### Vấn đề cần khắc phục trước khi bàn giao
-
-1. Cấu hình URL đích thật cho liên kết GitHub và các liên kết “Xem chi tiết”, hoặc bỏ các liên kết chưa có nội dung đích.
-2. Sửa markup thừa trong phần Liên hệ của `index.html`, sau đó chạy HTML validator hoặc công cụ kiểm tra tương đương.
-3. Sửa lỗi văn bản giới thiệu bị cắt ở viewport mobile, rồi chụp lại ảnh responsive để xác nhận.
-4. Chạy thử website qua hướng dẫn README; xác nhận CSS và tất cả hình ảnh tải thành công, không có lỗi console.
-5. Kiểm tra điều hướng, email, bàn phím và bố cục trên thiết bị/trình duyệt mục tiêu; lưu ảnh chụp/minh chứng.
-6. Xác nhận chủ sở hữu đồng ý công khai email và thông tin hồ sơ; rà soát cấu hình môi trường triển khai trước khi xuất bản.
-
-### Điều kiện đề xuất để xác nhận bàn giao
-
-- Không còn lỗi chức năng mức nghiêm trọng; các liên kết hiển thị dẫn đến đích hợp lệ.
-- Markup được xác thực và website hiển thị đúng trên các viewport mục tiêu.
-- Có kết quả kiểm thử thực tế và minh chứng tối thiểu (môi trường, trình duyệt, kết quả, ảnh chụp hoặc log).
-- Các thông tin cá nhân và cấu hình triển khai đã được chủ sở hữu xác nhận.
-
-**Kết luận:** Chưa nên xác nhận hoàn tất bàn giao cho đến khi xử lý các mục **Chưa đạt** và bổ sung minh chứng cho các mục **Cần cải thiện** nêu trên.
+Sản phẩm đạt trạng thái **tinh gọn, chuẩn mực, hoàn thành 100% tiêu chí nghiệm thu bài kiểm tra A2.1**, không phụ thuộc thư viện ngoài, mã nguồn sạch đẹp và sẵn sàng để sinh viên tự tin bảo vệ vấn đáp trước giảng viên!

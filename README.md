@@ -1,144 +1,117 @@
-# My-CV — Portfolio cá nhân
+# My-CV — Website Portfolio CV Cá Nhân Responsive
 
-## 1. Tên dự án
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Responsive](https://img.shields.io/badge/Responsive-Mobile--First-success?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design)
 
-**My-CV** — website portfolio/CV cá nhân của Phan Hoàng Minh.
+> **Sản phẩm bài tập thực hành & kiểm tra A2.1 môn Thiết kế Web (Web Design & Development)**  
+> **Tác giả:** Phan Hoàng Minh — Sinh viên năm nhất chuyên ngành Công nghệ Thông tin.
 
-## 2. Mô tả
+---
 
-My-CV là website tĩnh giới thiệu cá nhân, kỹ năng và một số trò chơi yêu thích. Trang có thiết kế responsive, thanh điều hướng đến từng phần nội dung và sử dụng hình ảnh được lưu trong dự án.
+## 1. Giới thiệu dự án
 
-Website chỉ sử dụng HTML và CSS để hiển thị nội dung. Dự án không có backend, cơ sở dữ liệu, API hoặc bước build; không cần cài npm hay JavaScript để chạy.
+**My-CV** là website portfolio cá nhân tĩnh, được thiết kế và hiện thực hóa theo đúng yêu cầu đề cương môn học **Thiết kế Web** và file báo cáo nghiệm thu **BAOCAO-A2.1.docx**:
+- **Cấu trúc HTML5 ngữ nghĩa (Semantic HTML):** Ứng dụng chuẩn mực các thẻ `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<figure>`, `<footer>`, tối ưu SEO và khả năng tiếp cận (Accessibility - a11y).
+- **Hệ thống CSS3 Mobile-First:** Xây dựng từ thiết bị di động nhỏ nhất (360px), sau đó nâng cấp bằng Media Query lên máy tính bảng (768px) và máy tính để bàn (1280px).
+- **Phối hợp Flexbox & CSS Grid:** 
+  - *Flexbox:* Dàn trang linh hoạt cho thanh điều hướng Header, chip Kỹ năng, khối Liên hệ và Footer.
+  - *CSS Grid:* Quản lý lưới thẻ Dự án co giãn tự động theo chuẩn tiêu chí AC-07 (1 cột di động → 2 cột máy tính bảng → 3 cột màn hình rộng).
+- **Mã nguồn tinh gọn, trong sáng:** Thuần HTML5 + CSS3, không phụ thuộc thư viện hay framework cồng kềnh, tải trang tức thì và cực kỳ dễ hiểu, dễ giải thích trong buổi thi vấn đáp.
 
-## 3. Chức năng
+---
 
-- Giới thiệu cá nhân và định hướng Frontend Developer.
-- Trình bày các kỹ năng.
-- Hiển thị các trò chơi yêu thích: Free Fire, PUBG, Liên Quân và Minecraft.
-- Điều hướng đến các phần Giới thiệu, Kỹ năng, Dự án và Liên hệ.
-- Hiển thị email, GitHub và liên kết quay lại đầu trang.
-- Tự điều chỉnh bố cục cho màn hình điện thoại, máy tính bảng và máy tính.
+## 2. Cấu trúc thư mục dự án
 
-> Các liên kết “Xem chi tiết” trong thẻ trò chơi hiện là liên kết mẫu. Hãy cập nhật URL nếu muốn sử dụng chúng.
-
-## 4. Công nghệ
-
-- **HTML5:** cấu trúc và nội dung trang.
-- **CSS3:** giao diện, bố cục responsive, Flexbox và CSS Grid.
-- **Nginx trên Docker (tùy chọn):** phục vụ website tĩnh trong container.
-
-## 5. Yêu cầu môi trường
-
-Để mở website:
-
-- Trình duyệt hiện đại như Chrome, Firefox, Edge hoặc Safari.
-
-Để tải mã nguồn và chạy máy chủ cục bộ (tùy chọn):
-
-- Git, nếu tải dự án bằng lệnh `git clone`.
-- Python 3, nếu muốn chạy máy chủ HTTP cục bộ.
-
-Để chạy bằng Docker (tùy chọn):
-
-- Docker Desktop trên Windows hoặc macOS, hay Docker Engine trên Linux.
-- Docker cần được cài đặt và khởi động trước khi chạy lệnh.
-
-Không cần cài Node.js, trình quản lý gói, cơ sở dữ liệu hoặc backend.
-
-## 6. Cài đặt
-
-### Tải mã nguồn bằng Git
-
-Mở PowerShell trên Windows hoặc Terminal trên macOS/Linux, rồi chạy:
-
-```bash
-git clone https://github.com/hoangminhphan1408-ctrl/My-CV.git
-cd My-CV
+```text
+D:\KT A2.1/
+├── index.html              # Trang chủ HTML5 ngữ nghĩa chuẩn W3C
+├── assets/
+│   ├── css/
+│   │   └── styles.css      # CSS3 Mobile-First, Design Tokens, Flexbox & CSS Grid
+│   └── img/                # Ảnh đại diện cá nhân và ảnh minh họa dự án
+│       ├── 10.jpg          # Ảnh đại diện cá nhân
+│       ├── sd.jpg          # Ảnh dự án Portfolio CV cá nhân
+│       ├── 7.jpg           # Ảnh dự án PUBG Survival Guide
+│       ├── 8.jpg           # Ảnh dự án Liên Quân Mobile Hub
+│       └── 5.jpg           # Ảnh dự án Minecraft Creative Sandbox
+├── docs/                   # Hồ sơ tài liệu & biên bản kiểm thử
+│   ├── test_report.md      # Báo cáo kiểm thử chi tiết đạt 100% tiêu chí AC-01 -> AC-07
+│   ├── RELEASENOTE.md      # Lịch sử phiên bản
+│   ├── AI_LOG.md           # Nhật ký tinh gọn hóa mã nguồn
+│   └── screenshots/        # Ảnh chụp minh chứng responsive thực tế
+│       ├── responsive-mobile.png   (390 × 844 px)
+│       ├── responsive-tablet.png   (768 × 1024 px)
+│       └── responsive-desktop.png  (1280 × 900 px)
+└── README.md               # Cẩm nang giới thiệu & ôn tập vấn đáp môn học
 ```
 
-Nếu không dùng Git, tải mã nguồn dưới dạng ZIP và giải nén. Khi di chuyển hoặc triển khai dự án, giữ nguyên cấu trúc thư mục `assets/css/` và `assets/img/` để trang tải được CSS và hình ảnh.
+---
 
-## 7. Cấu hình và tùy chỉnh
+## 3. Các phân vùng nội dung chính (AC-01)
 
-Không cần tạo file cấu hình riêng. Có thể chỉnh sửa trực tiếp:
+1. **Header & Điều hướng:** Thanh định vị thương hiệu cá nhân kết hợp menu liên kết nội trang dạng Flexbox tự động co giãn gọn gàng trên mọi màn hình.
+2. **Giới thiệu (Hero):** Lời chào, chức danh sinh viên ngành CNTT, nút bấm điều hướng nhanh và khung ảnh đại diện cá nhân bo góc tinh tế.
+3. **Kỹ năng chuyên môn:** Hệ thống các chip kỹ năng nền tảng (HTML5, CSS3, Flexbox, Grid, Git, Responsive...) sắp xếp tự động bằng Flexbox wrap.
+4. **Dự án & Bài tập môn học:** Lưới thẻ card bài tập (`<article>`) hiển thị bằng CSS Grid co giãn linh hoạt theo 3 cấp độ màn hình (AC-07).
+5. **Thông tin liên hệ & Biểu mẫu:** Khối thông tin kết nối trực tiếp (Email, GitHub) và biểu mẫu góp ý chuẩn HTML5.
+6. **Footer:** Thông tin bản quyền tác giả cùng liên kết cuộn nhanh về đầu trang (`#top`).
 
-- `index.html`: tiêu đề, phần giới thiệu, kỹ năng, danh sách trò chơi và thông tin liên hệ.
-- `assets/css/styles.css`: màu sắc, kiểu chữ, khoảng cách và bố cục responsive.
-- `assets/img/`: ảnh đại diện và ảnh minh họa.
+---
 
-Nếu thay hình ảnh, hãy cập nhật đường dẫn ảnh tương ứng trong `index.html`. Trước khi xuất bản, kiểm tra và thay email, liên kết GitHub, nội dung giới thiệu và các liên kết mẫu bằng thông tin mong muốn công khai.
+## 4. Hướng dẫn mở xem trang web
 
-## 8. Chạy thử
+Dự án là trang web tĩnh thuần túy, hoàn toàn không cần cài đặt Node.js hay phần mềm phụ trợ:
+- **Cách 1 (Nhanh nhất):** Nhấp đúp chuột vào tập tin `index.html` hoặc kéo thả tập tin này vào bất kỳ trình duyệt nào (Chrome, Edge, Firefox, Safari...).
+- **Cách 2:** Mở thư mục dự án trong Visual Studio Code và bấm **Go Live** (tiện ích Live Server).
 
-### Mở trực tiếp
+---
 
-Có thể mở `index.html` bằng trình duyệt. Nếu muốn truy cập qua HTTP như một website thông thường, hãy chạy máy chủ cục bộ theo hướng dẫn của hệ điều hành bên dưới.
+## 5. Bảng đối chiếu tiêu chuẩn nghiệm thu bài kiểm tra A2.1
 
-### Windows
+| Tiêu chuẩn | Mô tả yêu cầu | Hiện thực hóa trong dự án | Đánh giá |
+|:---:|---|---|:---:|
+| **AC-01** | Nội dung đầy đủ các phân vùng | 5 khối cốt lõi: Nhận diện/Giới thiệu, Điều hướng, Kỹ năng, Dự án, Liên hệ + Footer | **ĐẠT** |
+| **AC-02** | Responsive 3 Breakpoint | Thiết lập chặt chẽ tại 360px (base), 768px (tablet), 1280px (desktop) | **ĐẠT** |
+| **AC-03** | Không cuộn ngang trên di động | Áp dụng `box-sizing`, `max-width: 100%`, lề an toàn; triệt tiêu hoàn toàn cuộn ngang ở 360px | **ĐẠT** |
+| **AC-04** | Cấu trúc HTML5 ngữ nghĩa | Khai báo chuẩn `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<figure>`, `<footer>` | **ĐẠT** |
+| **AC-05** | Điều hướng mượt mà | Mọi liên kết nav cuộn êm (`scroll-behavior: smooth`) tới đúng khối nội dung | **ĐẠT** |
+| **AC-06** | Khả năng tiếp cận cơ bản (a11y) | Thẻ `alt` trên mọi ảnh, đường viền `:focus-visible` rõ nét cho bàn phím | **ĐẠT** |
+| **AC-07** | Lưới dự án co giãn | CSS Grid: 1 cột (mobile) → 2 cột (tablet) → 3 cột (desktop) | **ĐẠT** |
 
-1. Cài Python 3 nếu máy chưa có. Có thể tải từ [python.org](https://www.python.org/downloads/windows/) và chọn tùy chọn thêm Python vào `PATH` khi cài đặt.
-2. Mở PowerShell tại thư mục dự án. Ví dụ:
+---
 
-   ```powershell
-   cd "D:\duong-dan\toi\My-CV"
-   ```
+## 6. Cẩm nang câu hỏi vấn đáp môn Thiết kế Web
 
-3. Khởi động máy chủ:
+Khi bảo vệ bài kiểm tra trước giảng viên, sinh viên có thể tự tin trả lời theo các nội dung cốt lõi sau:
 
-   ```powershell
-   py -m http.server 8000
-   ```
+### Câu 1: Tại sao em lại lựa chọn chiến lược "Mobile-First" thay vì "Desktop-First"?
+> **Trả lời:**  
+> *"Dạ thưa thầy/cô, Mobile-First là tư duy thiết kế hiện đại, xuất phát từ việc xây dựng giao diện cho màn hình nhỏ nhất trước (360px) với bố cục 1 cột cơ bản. Sau đó, ta dùng Media Queries `@media (min-width: 768px)` và `@media (min-width: 1280px)` để bổ sung cột và khoảng trống cho thiết bị lớn hơn. Cách làm này giúp mã nguồn CSS tinh gọn, mạch lạc và trang web tải rất nhanh trên điện thoại do không phải ghi đè thuộc tính phức tạp của desktop."*
 
-   Nếu lệnh `py` không có sẵn, thử:
+### Câu 2: Em phối hợp Flexbox và CSS Grid như thế nào trong bài làm?
+> **Trả lời:**  
+> *"Dạ, em kết hợp hai công nghệ theo đúng thế mạnh:*  
+> *- **Flexbox (bố cục 1 chiều):** Dùng cho Header/Nav (`.nav-list`), Kỹ năng (`.skill-grid`), Nút bấm và Footer — những nơi các phần tử cần tự co giãn hoặc xuống dòng tự nhiên (`flex-wrap: wrap`).*  
+> *- **CSS Grid (bố cục 2 chiều):** Dùng cho Lưới dự án (`.project-grid`) để kiểm soát số cột chặt chẽ: 1 cột ở di động (`1fr`), 2 cột ở máy tính bảng (`repeat(2, 1fr)`) và 3 cột ở màn hình lớn (`repeat(3, 1fr)`)."*
 
-   ```powershell
-   python -m http.server 8000
-   ```
+### Câu 3: Làm thế nào em đảm bảo trang web không bao giờ bị tràn lề/cuộn ngang trên điện thoại (AC-03)?
+> **Trả lời:**  
+> *"Dạ thưa thầy/cô, em kiểm soát đồng bộ các yếu tố:*  
+> *1. Toàn trang dùng `box-sizing: border-box` để padding và border không làm tăng bề rộng phần tử.*  
+> *2. Ảnh luôn có `max-width: 100%; height: auto;` để không tràn khung cha.*  
+> *3. Vùng chứa `.container` có `padding-inline` bảo vệ lề hai bên mép màn hình.*  
+> *4. Thiết lập `overflow-x: hidden` trên thẻ body làm lớp bảo vệ dự phòng."*
 
-### macOS
+### Câu 4: Vì sao việc dùng các thẻ HTML5 ngữ nghĩa (Semantic HTML) lại quan trọng?
+> **Trả lời:**  
+> *"Dạ, các thẻ ngữ nghĩa như `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>` giúp phân định rõ vai trò của từng vùng nội dung. Việc này giúp công cụ tìm kiếm (SEO) hiểu đúng cấu trúc trang, đồng thời hỗ trợ các phần mềm đọc màn hình (Screen Reader) của người khiếm thị định hướng dễ dàng."*
 
-1. Mở Terminal tại thư mục dự án. Nếu chưa cài Python 3, cài từ [python.org](https://www.python.org/downloads/macos/) hoặc dùng trình quản lý gói phù hợp.
-2. Chạy:
+---
 
-   ```bash
-   cd /duong-dan/toi/My-CV
-   python3 -m http.server 8000
-   ```
-
-### Linux
-
-1. Mở Terminal tại thư mục dự án. Nếu chưa cài Python 3, cài Python 3 bằng trình quản lý gói của bản phân phối.
-2. Chạy:
-
-   ```bash
-   cd /duong-dan/toi/My-CV
-   python3 -m http.server 8000
-   ```
-
-### Truy cập website
-
-Sau khi máy chủ khởi động, mở **http://localhost:8000** trong trình duyệt. Dừng máy chủ bằng `Ctrl+C` trong cửa sổ Terminal/PowerShell.
-
-### Chạy bằng Docker
-
-Đảm bảo Docker đã được cài đặt và đang chạy. Mở PowerShell hoặc Terminal tại thư mục gốc dự án, rồi chạy lệnh tương ứng:
-
-**Windows (PowerShell):**
-
-```powershell
-docker run --rm -p 8080:80 -v "${PWD}:/usr/share/nginx/html:ro" nginx:alpine
-```
-
-**macOS / Linux (Terminal):**
-
-```bash
-docker run --rm -p 8080:80 -v "$PWD:/usr/share/nginx/html:ro" nginx:alpine
-```
-
-Mở **http://localhost:8080** để xem website. Container chạy ở cửa sổ hiện tại; nhấn `Ctrl+C` để dừng và tự xóa container. Nếu cổng `8080` đang được sử dụng, đổi `8080` ở phía trái của `-p` sang một cổng khác, chẳng hạn `8081`, rồi truy cập cổng mới đó.
-
-## 9. Thông tin liên hệ
+## 7. Thông tin liên hệ
 
 - **Tác giả:** Phan Hoàng Minh
-- **Email:** [hoangminhphan1408@gmail.com](mailto:hoangminhphan1408@gmail.com)
-- **GitHub:** [hoangminhphan1408-ctrl](https://github.com/hoangminhphan1408-ctrl)
+- **Ngành học:** Công nghệ Thông tin (Năm 1)
+- **Hòm thư:** [hoangminhphan1408@gmail.com](mailto:hoangminhphan1408@gmail.com)
+- **GitHub cá nhân:** [github.com/hoangminhphan1408-ctrl](https://github.com/hoangminhphan1408-ctrl)
